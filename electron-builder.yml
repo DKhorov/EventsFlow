@@ -1,0 +1,12 @@
+appId: com.example.eventsflow
+productName: eventsflow
+copyright: Copyright © 2026 AtomGlide
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - from: .
+    filter:
+      - package.json
+      - app
+publish: null
